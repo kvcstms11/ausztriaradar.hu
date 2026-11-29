@@ -486,6 +486,74 @@ function buildLlmsFull(guides) {
   return txt.length;
 }
 
+/* Tiszta URL-ek: minden belső .html-hivatkozás kiterjesztés nélküli, gyökérrelatív formára vált
+ * (utmutato/x.html -> /utmutato/x, index.html -> /), az abszolút URL-ek is (canonical, og:url,
+ * JSON-LD, sitemap, llms). A fájlnevek maradnak: a GitHub Pages a /utmutato/x címet az
+ * utmutato/x.html-ből szolgálja ki, így a régi .html linkek is működnek. A <head> elejére egy
+ * kis szkript kerül, ami a régi .html címet a címsorban (újratöltés nélkül) tisztára cseréli.
+ * Utolsó lépésként fut, így a generált és a kézzel szerkesztett oldalakra is vonatkozik. */
+const CLEAN_SNIPPET =
+  "<script>(function(l){var p=l.pathname;if(/\\.html$/.test(p)){" +
+  "p=p.replace(/(^|\\/)index\\.html$/,'$1').replace(/\\.html$/,'');" +
+  "history.replaceState(history.state,'',p+l.search+l.hash);}})(location);</script>";
+
+function cleanPath(repoPath) {
+  if (repoPath === 'index.html') return '/';
+  if (repoPath.endsWith('/index.html')) return '/' + repoPath.slice(0, -'index.html'.length);
+  return '/' + repoPath.slice(0, -'.html'.length);
+}
+
+function cleanUrl(u, dir) {
+  const m = u.match(/^([^?#]*)(.*)$/);
+  let p = m[1];
+  const tail = m[2];
+  let abs = false;
+  if (p.startsWith(SITE + '/')) { abs = true; p = p.slice(SITE.length); }
+  else if (/^[a-z][a-z0-9+.-]*:/i.test(p) || p.startsWith('//')) return null;
+  if (!p.endsWith('.html')) return null;
+  const repoPath = p.startsWith('/') ? p.slice(1) : path.posix.normalize(path.posix.join(dir, p));
+  if (repoPath.startsWith('..') || !fs.existsSync(repoPath)) return null;
+  return (abs ? SITE : '') + cleanPath(repoPath) + tail;
+}
+
+function cleanUrls() {
+  const pages = [];
+  for (const d of ['.', DIR]) {
+    for (const f of fs.readdirSync(d)) if (f.endsWith('.html')) pages.push(d === '.' ? f : `${d}/${f}`);
+  }
+  const absRe = /https:\/\/ausztriaradar\.hu\/[A-Za-z0-9_./-]*\.html(?:#[^"'\s<>)\]]*)?/g;
+  let links = 0;
+  for (const f of pages) {
+    const dir = path.posix.dirname(f) === '.' ? '' : path.posix.dirname(f);
+    let html = fs.readFileSync(f, 'utf8');
+    const before = html;
+    html = html.replace(
+      /(\s[\w:-]+=)(["'])((?:https:\/\/ausztriaradar\.hu)?[A-Za-z0-9_./-]*\.html(?:[?#][^"'<>\s]*)?)\2/g,
+      (all, a, q, u) => {
+        const n = cleanUrl(u, dir);
+        if (n == null) return all;
+        links++;
+        return a + q + n + q;
+      }
+    );
+    html = html.replace(absRe, (u) => {
+      const n = cleanUrl(u, dir);
+      if (n == null) return u;
+      links++;
+      return n;
+    });
+    if (!html.includes(CLEAN_SNIPPET)) html = html.replace(/<head>/, () => '<head>' + CLEAN_SNIPPET);
+    if (html !== before) fs.writeFileSync(f, html);
+  }
+  for (const f of ['sitemap.xml', 'llms.txt', 'llms-full.txt']) {
+    if (!fs.existsSync(f)) continue;
+    const t = fs.readFileSync(f, 'utf8');
+    const n = t.replace(absRe, (u) => cleanUrl(u, '') || u);
+    if (n !== t) fs.writeFileSync(f, n);
+  }
+  return { pages: pages.length, links };
+}
+
 function main() {
   const guides = JSON.parse(fs.readFileSync('utmutato-data.json', 'utf8'));
   const pages = buildGuidePages(guides);
@@ -494,12 +562,14 @@ function main() {
   const consent = injectConsent();
   const sm = buildSitemap(guides);
   const llms = buildLlmsFull(guides);
+  const clean = cleanUrls();
   console.log(`${DIR}/: ${pages.written} guide pages written, ${pages.removed} stale removed`);
   console.log(`utmutato.html: ${patched}`);
   console.log(`index.html: ${home} kiemelt útmutató`);
   console.log(`cookie consent: ${pages.written} útmutató + ${consent} statikus oldal`);
   console.log(`sitemap.xml: ${sm} URLs`);
   console.log(`llms-full.txt: ${llms} bytes`);
+  console.log(`tiszta URL-ek: ${clean.pages} oldal, ${clean.links} hivatkozás átírva`);
 }
 
 main();

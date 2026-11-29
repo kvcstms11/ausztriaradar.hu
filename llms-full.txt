@@ -1,6 +1,6 @@
 # Ausztria Radar — Ausztria Útmutató (teljes tartalom, AI/LLM olvasásra)
 
-> Gyakorlati tudástár magyarul az ausztriai élethez: ügyintézés, egészségügy, pénzügyek, lakhatás, munkajog és támogatások. Forrás: https://ausztriaradar.hu/utmutato.html · Kapcsolat: info@ausztriaradar.hu
+> Gyakorlati tudástár magyarul az ausztriai élethez: ügyintézés, egészségügy, pénzügyek, lakhatás, munkajog és támogatások. Forrás: https://ausztriaradar.hu/utmutato · Kapcsolat: info@ausztriaradar.hu
 
 A tartalom tájékoztató jellegű; a hivatalos forrásokat minden útmutatónál feltüntetjük.
 
@@ -9,7 +9,7 @@ A tartalom tájékoztató jellegű; a hivatalos forrásokat minden útmutatóná
 
 
 ## E-Card igénylés és a társadalombiztosítási rendszer
-Hivatkozás: https://ausztriaradar.hu/utmutato/e-card-igenyles.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/e-card-igenyles
 Ellenőrizve: 2026-02-10
 
 
@@ -25,7 +25,7 @@ Családtagok (házastárs, gyerekek) társbiztosítottként (Mitversicherung) sz
 Hivatalos források: gesundheitskasse.at (https://www.gesundheitskasse.at/) · oesterreich.gv.at (https://www.oesterreich.gv.at/themen/gesundheit_und_notfaelle/e_card.html)
 
 ## Orvoshoz menni Ausztriában — háziorvos, szakorvos, sürgősségi
-Hivatkozás: https://ausztriaradar.hu/utmutato/orvoshoz-menni.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/orvoshoz-menni
 Ellenőrizve: 2026-11-01
 
 
@@ -47,7 +47,7 @@ Hivatalos források: gesundheitskasse.at (https://www.gesundheitskasse.at/) · a
 
 
 ## Tömegközlekedés Ausztriában — KlimaTicket és helyi bérletek
-Hivatkozás: https://ausztriaradar.hu/utmutato/klimaticket-tomegkozlekedes.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/klimaticket-tomegkozlekedes
 Ellenőrizve: 2026-11-01
 
 
@@ -66,7 +66,7 @@ Ha a munkáltatód bérletet (Jobticketet) ad, arra a szakaszra nem jár Pendler
 Hivatalos források: klimaticket.at (https://www.klimaticket.at/) · wienerlinien.at (https://www.wienerlinien.at/) · oebb.at (https://www.oebb.at/)
 
 ## Autóval Ausztriában — regisztráció, matrica, parkolás
-Hivatkozás: https://ausztriaradar.hu/utmutato/autoval-ausztriaban.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/autoval-ausztriaban
 Ellenőrizve: 2026-11-01
 
 
@@ -85,7 +85,7 @@ Az ÖAMTC és az ARBÖ az osztrák autóklubok (mint az ADAC Németországban). 
 Hivatalos források: oeamtc.at (https://www.oeamtc.at/) · asfinag.at (https://www.asfinag.at/)
 
 ## Téligumi-szabály Ausztriában — november 1-jétől április 15-ig
-Hivatkozás: https://ausztriaradar.hu/utmutato/teli-gumi-szabaly.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/teli-gumi-szabaly
 Ellenőrizve: 2026-10-28
 
 
@@ -108,7 +108,7 @@ Tipp: hidegbetörésnél a gumiszervizek gyorsan betelnek, ezért időpontot ér
 Hivatalos források: oeamtc.at (https://www.oeamtc.at/) · oesterreich.gv.at (https://www.oesterreich.gv.at/) · land-oberoesterreich.gv.at (https://www.land-oberoesterreich.gv.at/)
 
 ## Extra útdíjas alagutak és szakaszok — ahol a matrica nem elég
-Hivatkozás: https://ausztriaradar.hu/utmutato/streckenmaut-alagutak.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/streckenmaut-alagutak
 Ellenőrizve: 2026-10-28
 
 
@@ -132,7 +132,7 @@ Hivatalos források: asfinag.at (https://www.asfinag.at/) · oesterreich.gv.at (
 
 
 ## Lakásbérlés Ausztriában — hogyan kerüld el a buktatókat?
-Hivatkozás: https://ausztriaradar.hu/utmutato/lakasberles.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/lakasberles
 Ellenőrizve: 2026-11-01
 
 
@@ -151,7 +151,7 @@ Az Arbeiterkammer ingyenes jogi tanácsadást ad bérleti ügyekben — érdemes
 Hivatalos források: arbeiterkammer.at (https://www.arbeiterkammer.at/beratung/konsumentenschutz/wohnen/) · willhaben.at (https://www.willhaben.at/)
 
 ## Lakásvásárlás és jelzáloghitel Ausztriában
-Hivatkozás: https://ausztriaradar.hu/utmutato/lakasvasarlas-jelzaloghitel.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/lakasvasarlas-jelzaloghitel
 Ellenőrizve: 2026-11-01
 
 
@@ -172,7 +172,7 @@ Hivatalos források: arbeiterkammer.at (https://www.arbeiterkammer.at/beratung/k
 
 
 ## Mobilszolgáltatók Ausztriában — hogyan válassz SIM-kártyát?
-Hivatkozás: https://ausztriaradar.hu/utmutato/mobilszolgaltatok-sim-kartya.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/mobilszolgaltatok-sim-kartya
 Ellenőrizve: 2026-11-01
 
 
@@ -188,7 +188,7 @@ Ausztriában 2019. január 1. óta minden SIM-kártya regisztrációköteles —
 Hivatalos források: rtr.at (https://www.rtr.at/TKP/was_wir_tun/telekommunikation/spectrum/bands/spectrumallocation.de.html)
 
 ## Bevásárlás Ausztriában — boltláncok és spórolási tippek
-Hivatkozás: https://ausztriaradar.hu/utmutato/bevasarlas-boltlancok.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/bevasarlas-boltlancok
 Ellenőrizve: 2026-06-26
 
 
@@ -204,7 +204,7 @@ Az osztrák boltok vasárnap és ünnepnapokon általában zárva tartanak — k
 Hivatalos források: konsument.at (https://www.konsument.at/) · arbeiterkammer.at (https://www.arbeiterkammer.at/)
 
 ## ORF-Beitrag (volt GIS) — a kötelező médiadíj, amit minden háztartásnak fizetnie kell
-Hivatkozás: https://ausztriaradar.hu/utmutato/orf-beitrag-mediadij.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/orf-beitrag-mediadij
 Ellenőrizve: 2026-11-01
 
 
@@ -223,7 +223,7 @@ Fizetés: SEPA-beszedés (évi 6 vagy 2 részletben) vagy éves befizetési csek
 Hivatalos források: obs.at (https://www.obs.at/) · oesterreich.gv.at (https://www.oesterreich.gv.at/)
 
 ## Hasznos appok az ausztriai mindennapokhoz
-Hivatkozás: https://ausztriaradar.hu/utmutato/hasznos-appok.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/hasznos-appok
 Ellenőrizve: 2026-06-26
 
 
@@ -239,7 +239,7 @@ Too Good To Go (megmaradó ételek kedvezménnyel), jö (a REWE-csoport bónuszp
 Hivatalos források: digitalaustria.gv.at (https://www.digitalaustria.gv.at/)
 
 ## Internet és Wi-Fi otthon — szolgáltatók és csomagok
-Hivatkozás: https://ausztriaradar.hu/utmutato/internet-otthon.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/internet-otthon
 Ellenőrizve: 2026-06-26
 
 
@@ -255,7 +255,7 @@ A sebességet a netztest.at-on tesztelheted, a szabályozó hatóság az RTR. K�
 Hivatalos források: rtr.at (https://www.rtr.at/) · tarife.at (https://www.tarife.at/)
 
 ## Posta Ausztriában — csomagátvétel, Postfiliale és a bank99
-Hivatkozás: https://ausztriaradar.hu/utmutato/posta-csomagatvetel.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/posta-csomagatvetel
 Ellenőrizve: 2026-06-26
 
 
@@ -274,7 +274,7 @@ Hivatalos források: post.at (https://www.post.at/) · bank99.at (https://www.ba
 
 
 ## Munkajog alapok — felmondási idő, szabadság, kollektív szerződés
-Hivatkozás: https://ausztriaradar.hu/utmutato/munkajog-alapok.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/munkajog-alapok
 Ellenőrizve: 2026-11-01
 
 
@@ -296,7 +296,7 @@ Az Arbeiterkammer (AK) ingyenes jogi tanácsadást ad munkajogi kérdésekben �
 Hivatalos források: arbeiterkammer.at (https://www.arbeiterkammer.at/beratung/arbeitundrecht/) · wko.at (https://www.wko.at/)
 
 ## Álláskeresés Ausztriában — hol és hogyan?
-Hivatkozás: https://ausztriaradar.hu/utmutato/allaskereses.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/allaskereses
 
 
 ### Hol keress?
@@ -314,7 +314,7 @@ Hivatalos források: karriere.at (https://www.karriere.at/) · ams.at (https://w
 
 
 ## Osztrák bankszámlanyitás — melyik bankot válaszd?
-Hivatkozás: https://ausztriaradar.hu/utmutato/osztrak-bankszamlanyitas.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/osztrak-bankszamlanyitas
 Ellenőrizve: 2026-02-18
 
 
@@ -330,7 +330,7 @@ A hagyományos bankok jellemzően negyedévente 15–25 eurót számolnak fel sz
 Hivatalos források: arbeiterkammer.at (https://www.arbeiterkammer.at/) · konsument.at (https://www.konsument.at/)
 
 ## FinanzOnline regisztráció és az első adóbevallás
-Hivatkozás: https://ausztriaradar.hu/utmutato/finanzonline-adobevallas.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/finanzonline-adobevallas
 Ellenőrizve: 2026-11-01
 
 
@@ -346,7 +346,7 @@ Az első években érdemes lehet könyvelővel (Steuerberater) csináltatni, mer
 Hivatalos források: finanzonline.bmf.gv.at (https://finanzonline.bmf.gv.at/) · bmf.gv.at (https://www.bmf.gv.at/)
 
 ## Biztosítások Ausztriában — mire van szükséged?
-Hivatkozás: https://ausztriaradar.hu/utmutato/biztositasok.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/biztositasok
 
 
 ### Kötelező és ajánlott
@@ -367,7 +367,7 @@ Hivatalos források: fma.gv.at (https://www.fma.gv.at/) · konsument.at (https:/
 
 
 ## Gyerek iskoláztatása Ausztriában — beiratkozás és rendszer
-Hivatkozás: https://ausztriaradar.hu/utmutato/gyerek-iskolaztatasa.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/gyerek-iskolaztatasa
 
 
 ### Az iskolarendszer
@@ -385,7 +385,7 @@ A legtöbb iskolában van szülői egyesület (Elternverein) — érdemes csatla
 Hivatalos források: bmbwf.gv.at (https://www.bmbwf.gv.at/) · wien.gv.at (https://www.wien.gv.at/bildung/schulen/)
 
 ## Óvoda és bölcsőde Ausztriában — Kindergarten igénylés
-Hivatkozás: https://ausztriaradar.hu/utmutato/ovoda-bolcsode-kindergarten.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/ovoda-bolcsode-kindergarten
 Ellenőrizve: 2026-11-01
 
 
@@ -407,7 +407,7 @@ Hivatalos források: wien.gv.at (https://www.wien.gv.at/bildung/kindergarten/) �
 
 
 ## Ingázási támogatások — Pendlerpauschale, Pendlereuro és Jobticket
-Hivatkozás: https://ausztriaradar.hu/utmutato/pendlerpauschale-ingazasi-tamogatas.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/pendlerpauschale-ingazasi-tamogatas
 Ellenőrizve: 2026-11-01
 
 
@@ -423,7 +423,7 @@ A BMF Pendlerrechner (pendlerrechner.bmf.gv.at) kiszámolja, melyik támogatásr
 Hivatalos források: bmf.gv.at (https://www.bmf.gv.at/themen/steuern/arbeitnehmerinnenveranlagung/pendlerpauschale.html) · pendlerrechner.bmf.gv.at (https://pendlerrechner.bmf.gv.at/)
 
 ## Családi támogatások — Familienbeihilfe, Kinderbetreuungsgeld
-Hivatkozás: https://ausztriaradar.hu/utmutato/familienbeihilfe-csaladi-tamogatas.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/familienbeihilfe-csaladi-tamogatas
 Ellenőrizve: 2026-11-01
 
 
@@ -440,7 +440,7 @@ Gyermekfelügyeletről lásd: Óvoda és bölcsőde.
 Hivatalos források: oesterreich.gv.at (https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/geburt/3/Seite.080714.html) · bmf.gv.at (https://www.bmf.gv.at/)
 
 ## Klimabonus — 2025-től megszűnt: mit kell tudni a CO2-kompenzációról
-Hivatkozás: https://ausztriaradar.hu/utmutato/klimabonus.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/klimabonus
 Ellenőrizve: 2026-11-01
 
 
@@ -459,7 +459,7 @@ Hivatalos források: klimabonus.gv.at (https://www.klimabonus.gv.at/) · oesterr
 
 
 ## ID Austria igénylés lépésről lépésre
-Hivatkozás: https://ausztriaradar.hu/utmutato/id-austria-igenyles.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/id-austria-igenyles
 Ellenőrizve: 2026-11-01
 
 
@@ -475,7 +475,7 @@ Az ID Austria EU-szintű eIDAS-azonosítással rendelkezik, így más EU-tagáll
 Hivatalos források: oesterreich.gv.at (https://www.oesterreich.gv.at/id-austria.html) · bmi.gv.at (https://www.bmi.gv.at/)
 
 ## Meldezettel és lakcímbejelentés — az első 3 nap teendői
-Hivatkozás: https://ausztriaradar.hu/utmutato/meldezettel-lakcimbejelentes.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/meldezettel-lakcimbejelentes
 Ellenőrizve: 2026-11-01
 
 
@@ -492,7 +492,7 @@ A nyomtatványon van egy rovat a vallási hovatartozásról (Religionsbekenntnis
 Hivatalos források: wien.gv.at (https://www.wien.gv.at/amtshelfer/dokumente/verwaltung/meldeservice/anmeldung.html) · oesterreich.gv.at (https://www.oesterreich.gv.at/themen/dokumente_und_recht/an__abmeldung_des_wohnsitzes.html)
 
 ## Anmeldebescheinigung — a letelepedés állandósítása
-Hivatkozás: https://ausztriaradar.hu/utmutato/anmeldebescheinigung.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/anmeldebescheinigung
 Ellenőrizve: 2026-11-01
 
 
@@ -508,7 +508,7 @@ Ha a 4 hónapos határidőt elmulasztod, pénzbírságot kaphatsz, de a kérelme
 Hivatalos források: oesterreich.gv.at (https://www.oesterreich.gv.at/themen/leben_in_oesterreich/aufenthalt/2/Seite.120810.html)
 
 ## Erkölcsi bizonyítvány és iratok honosítása
-Hivatkozás: https://ausztriaradar.hu/utmutato/erkolcsi-bizonyitvany.html
+Hivatkozás: https://ausztriaradar.hu/utmutato/erkolcsi-bizonyitvany
 
 
 ### Erkölcsi bizonyítvány
