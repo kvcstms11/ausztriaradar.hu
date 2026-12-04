@@ -300,6 +300,7 @@ function buildGuidePages(guides) {
   });
   let removed = 0;
   for (const f of fs.readdirSync(DIR)) {
+    if (f === 'index.html') continue; // mappa-index átirányítás (buildDirIndex)
     if (f.endsWith('.html') && !wanted.has(f)) { fs.unlinkSync(path.join(DIR, f)); removed++; }
   }
   return { written: wanted.size, removed };
@@ -519,7 +520,11 @@ function cleanUrl(u, dir) {
 function cleanUrls() {
   const pages = [];
   for (const d of ['.', DIR]) {
-    for (const f of fs.readdirSync(d)) if (f.endsWith('.html')) pages.push(d === '.' ? f : `${d}/${f}`);
+    for (const f of fs.readdirSync(d)) {
+      if (!f.endsWith('.html')) continue;
+      if (d !== '.' && f === 'index.html') continue; // a mappa-index átirányítást nem írjuk át
+      pages.push(d === '.' ? f : `${d}/${f}`);
+    }
   }
   const absRe = /https:\/\/ausztriaradar\.hu\/[A-Za-z0-9_./-]*\.html(?:#[^"'\s<>)\]]*)?/g;
   let links = 0;
@@ -554,6 +559,34 @@ function cleanUrls() {
   return { pages: pages.length, links };
 }
 
+/* Mappa-index átirányítás: a /utmutato/ (perjellel) címnek nincs saját oldala, a hub a /utmutato
+ * (utmutato.html), ezért a GitHub Pages 404-et adna rá. Ide egy kis index.html kerül, ami azonnal a
+ * hubra visz (meta refresh + location.replace, a #hash megmarad), canonicalja a hub. A GitHub Pages a
+ * perjel nélküli /utmutato címre továbbra is az utmutato.html-t adja (élőben ellenőrizve), így nincs
+ * ütközés. Nincs benne GA4 és süti-sáv, nem kerül a sitemapbe és az llms-fájlokba, és a cleanUrls()
+ * sem írja át. */
+function buildDirIndex() {
+  const url = `${SITE}/${DIR}`;
+  const name = 'Ausztria Útmutató';
+  const html = `<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>${esc(name)} | Ausztria Radar</title>
+<link rel="canonical" href="${url}">
+<meta http-equiv="refresh" content="0; url=${url}">
+<script>location.replace("${url}"+location.hash)</script>
+</head>
+<body>
+<p><a href="${url}">${esc(name)} →</a></p>
+</body>
+</html>
+`;
+  const f = path.join(DIR, 'index.html');
+  if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== html) fs.writeFileSync(f, html);
+  return f;
+}
+
 function main() {
   const guides = JSON.parse(fs.readFileSync('utmutato-data.json', 'utf8'));
   const pages = buildGuidePages(guides);
@@ -563,6 +596,7 @@ function main() {
   const sm = buildSitemap(guides);
   const llms = buildLlmsFull(guides);
   const clean = cleanUrls();
+  const dirIdx = buildDirIndex();
   console.log(`${DIR}/: ${pages.written} guide pages written, ${pages.removed} stale removed`);
   console.log(`utmutato.html: ${patched}`);
   console.log(`index.html: ${home} kiemelt útmutató`);
@@ -570,6 +604,7 @@ function main() {
   console.log(`sitemap.xml: ${sm} URLs`);
   console.log(`llms-full.txt: ${llms} bytes`);
   console.log(`tiszta URL-ek: ${clean.pages} oldal, ${clean.links} hivatkozás átírva`);
+  console.log(`mappa-index átirányítás: ${dirIdx} → /${DIR}`);
 }
 
 main();
